@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether Ring Bar</string>
+    <string name="accessibility_service_description">Помогает оверлею статус-бара отслеживать смену окон и оставаться активным в системе.</string>
+</resources>
